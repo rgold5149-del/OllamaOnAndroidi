@@ -1,0 +1,6 @@
+anthropic>=0.7.0
+python-dotenv>=1.0.0
+rclpy>=0.0.0
+sensor-msgs>=0.0.0
+geometry-msgs>=0.0.0
+std-msgs>=0.0.0
